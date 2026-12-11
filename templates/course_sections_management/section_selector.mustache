@@ -1,0 +1,7 @@
+<select id="section-list" size="10" class="form-control" style="height:300px">
+    {{#sections}}
+        <option value="{{id}}" style="{{#hidden}}color: #808080; font-style: italic;{{/hidden}}">
+            {{name}} ({{editors}}) {{#hidden}}👁️‍🗨️{{/hidden}}
+        </option>
+    {{/sections}}
+</select>

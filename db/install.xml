@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XMLDB PATH="course/format/toolkit/tool/sectionroles/db" VERSION="20261125" COMMENT="XMLDB file for Moodle tool_sectionroles"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="../../../../../../lib/xmldb/xmldb.xsd"
+>
+    <TABLES>
+        <TABLE NAME="tool_sectionroles" COMMENT="Stores the relationship between course sections and roles allowed to edit them">
+            <FIELDS>
+                <FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
+                <FIELD NAME="sectionid" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false" COMMENT="The ID of the course section from the course_sections table"/>
+                <FIELD NAME="roleid" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false" COMMENT="The ID of the role authorized to edit this section"/>
+            </FIELDS>
+            <KEYS>
+                <KEY NAME="primary" TYPE="primary" FIELDS="id"/>
+                <KEY NAME="section_role_unique" TYPE="unique" FIELDS="sectionid, roleid" COMMENT="Ensures a role is assigned only once per section"/>
+            </KEYS>
+        </TABLE>
+    </TABLES>
+</XMLDB>

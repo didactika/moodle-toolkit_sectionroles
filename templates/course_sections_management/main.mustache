@@ -1,0 +1,35 @@
+<div class="d-flex gap-4">
+    <div class="w-50 mr-5">
+        <h4>{{str.courses}}</h4>
+        <div id="course-selector">
+            {{> tool_sectionroles/course_sections_management/course_selector }}
+        </div>
+
+        <div class="mt-3">
+            <input
+                    type="text"
+                    id="course-search"
+                    class="form-control w-50"
+                    placeholder="{{#str}}search, core{{/str}}"
+                    autocomplete="off"
+            >
+        </div>
+    </div>
+
+    <div class="w-50">
+        <h4>{{str.selected_course_sections}}</h4>
+        <div id="section-selector">
+            {{> tool_sectionroles/course_sections_management/section_selector }}
+        </div>
+
+        <button
+                type="button"
+                id="manage-roles"
+                class="btn btn-primary mt-3"
+                data-url="{{rolesurl}}"
+        >
+            {{str.add_remove_sections}}
+        </button>
+
+    </div>
+</div>

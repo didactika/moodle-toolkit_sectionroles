@@ -1,0 +1,7 @@
+<select id="course-list" size="10" class="form-control" style="height:300px">
+    {{#courses}}
+        <option value="{{id}}">
+            {{name}} ({{numsections}})
+        </option>
+    {{/courses}}
+</select>

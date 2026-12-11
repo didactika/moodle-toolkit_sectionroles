@@ -15,17 +15,23 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * Language strings for PLUGINTYPE_PLUGINNAME
+ * Capability definitions for tool_sectionroles.
  *
- * VERIFY: rename this file to match $plugin->component from version.php
- * (e.g. lang/en/local_servicemanager.php), and fill in @author.
- *
- * @package    PLUGINTYPE_PLUGINNAME
- * @copyright  YEAR YOUR ORGANISATION
- * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @package    tool_sectionroles
+ * @copyright  2026 Didactika.org
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
 defined('MOODLE_INTERNAL') || die();
 
-// Mandatory: moodle-plugin-ci validate fails without a pluginname string.
-$string['pluginname'] = 'PLUGINTYPE_PLUGINNAME'; // VERIFY: replace before first commit.
+$capabilities = [
+    'format/toolkit:edit_selected_sections' => [
+        'captype' => 'write',
+        'contextlevel' => CONTEXT_COURSE,
+        'archetypes' => [
+            'manager' => CAP_ALLOW,
+            'editingteacher' => CAP_PREVENT,
+            'teacher' => CAP_PREVENT,
+        ],
+    ],
+];
