@@ -30,7 +30,7 @@ $plugin->requires  = 2024100700;        // Requires Moodle 4.5.
 $plugin->component = 'tool_sectionroles'; // Full name of the plugin (frankenstyle).
 $plugin->supported = [405, 405];
 $plugin->maturity  = MATURITY_ALPHA;
-$plugin->release   = '0.1.0';
+$plugin->release   = '0.1.0-m405';
 $plugin->dependencies = [
     'format_toolkit' => 2026120300,
 ];
